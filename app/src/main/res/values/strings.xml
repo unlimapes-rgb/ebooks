@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">NutriVision AI</string>
+
+    <!-- Onboarding / Home -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_subtitle">Let\'s scan your next meal</string>
+    <string name="home_today_calories">Today\'s calories</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="home_recent_scans">Recent scans</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_chat">Coach</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Live Food Scanner</string>
+    <string name="scanner_hint">Point the camera at your food</string>
+    <string name="scanner_capture">Capture</string>
+    <string name="scanner_gallery">Gallery</string>
+    <string name="scanner_analyzing">Analyzing…</string>
+    <string name="scanner_permission_required">Camera permission is required to scan food.</string>
+    <string name="scanner_grant_permission">Grant permission</string>
+
+    <!-- Results -->
+    <string name="results_title">Detection Results</string>
+    <string name="results_save">Save to log</string>
+    <string name="results_generate_recipes">Generate recipes</string>
+    <string name="results_confidence">%1$d%% confidence</string>
+
+    <!-- Recipes -->
+    <string name="recipes_title">AI Recipe Suggestions</string>
+    <string name="recipes_empty">Scan ingredients to generate recipe ideas.</string>
+    <string name="recipes_difficulty">Difficulty: %1$s</string>
+    <string name="recipes_time">%1$d min</string>
+
+    <!-- History -->
+    <string name="history_title">Nutrition history</string>
+    <string name="history_empty">Your scanned meals will appear here.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_bmi">BMI</string>
+    <string name="profile_water">Water intake</string>
+    <string name="profile_goals">Daily goals</string>
+
+    <!-- Chat -->
+    <string name="chat_title">AI Nutrition Coach</string>
+    <string name="chat_hint">Ask about nutrition, recipes, or your goals…</string>
+    <string name="chat_send">Send</string>
+
+    <!-- Generic -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection.</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+</resources>
