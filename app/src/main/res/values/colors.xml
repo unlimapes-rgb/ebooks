@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette - futuristic green/teal with neon accents -->
+    <color name="brand_primary">#00E5A8</color>
+    <color name="brand_secondary">#00B8D4</color>
+    <color name="brand_tertiary">#7C4DFF</color>
+
+    <color name="splash_background">#0B0F14</color>
+    <color name="splash_icon_tint">#00E5A8</color>
+</resources>
